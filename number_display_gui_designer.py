@@ -1,6 +1,8 @@
 import sys
+
 from PySide6 import QtWidgets
 from PySide6.QtCore import Slot
+
 from ui_number_display_app import Ui_MainWindow
 
 
@@ -18,4 +20,13 @@ class UserInterface(QtWidgets.QMainWindow):
     def add_value_button_clicked(self):
         self.ui.textedit.append(f"{self.ui.value.value()}")
 
-    def main
+
+def main():
+    app = QtWidgets.QApplication(sys.argv)
+    ui = UserInterface()
+    ui.show()
+    sys.exit(app.exec())
+
+
+if __name__ == "__main__":
+    main()
