@@ -7,6 +7,7 @@
 ##
 ## WARNING! All changes made in this file will be lost when recompiling UI file!
 ################################################################################
+
 from PySide6.QtCore import (
     QCoreApplication,
     QDate,
@@ -84,6 +85,11 @@ class Ui_MainWindow(object):
 
         self.verticalLayout.addLayout(self.horizontalLayout_3)
 
+        self.quit_button = QPushButton(self.centralwidget)
+        self.quit_button.setObjectName("quit_button")
+
+        self.verticalLayout.addWidget(self.quit_button)
+
         MainWindow.setCentralWidget(self.centralwidget)
         self.menubar = QMenuBar(MainWindow)
         self.menubar.setObjectName("menubar")
@@ -106,5 +112,6 @@ class Ui_MainWindow(object):
         self.add_value_button.setText(
             QCoreApplication.translate("MainWindow", "Add value", None)
         )
+        self.quit_button.setText(QCoreApplication.translate("MainWindow", "Quit", None))
 
     # retranslateUi

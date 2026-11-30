@@ -14,11 +14,15 @@ class UserInterface(QtWidgets.QMainWindow):
         self.ui.setupUi(self)
 
         self.ui.add_value_button.clicked.connect(self.add_value_button_clicked)
+        self.ui.quit_button.clicked.connect(self.quit_button_clicked)
         self.show()
 
     @Slot()
     def add_value_button_clicked(self):
         self.ui.textedit.append(f"{self.ui.value.value()}")
+
+    def quit_button_clicked(self):
+        self.close()
 
 
 def main():
